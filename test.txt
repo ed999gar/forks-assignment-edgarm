@@ -1,0 +1,3 @@
+hello world
+this line has main function
+main again in this line
